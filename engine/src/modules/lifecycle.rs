@@ -143,7 +143,7 @@ impl<'a> ModuleContext<'a> {
     }
 
     /// Publish a typed API under its `ApiClass` identity.
-    pub fn publish<A>(&mut self, api: Arc<A>, summary: &str) -> crate::Result<>()
+    pub fn publish<A>(&mut self, api: Arc<A>, summary: &str) -> crate::Result<()>
     where
         A: ?Sized + crate::modules::api::ApiClass + Send + Sync + 'static,
     {

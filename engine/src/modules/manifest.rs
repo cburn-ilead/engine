@@ -48,7 +48,7 @@ pub struct ApiDecl {
 pub struct Dependency {
     pub module: ModuleId,
     /// Minimum provider module version (major must match).
-    version: ApiVersion_placeholder,
+    pub version: ApiVersion,
     /// `false` = optional dependency.
     #[serde(default = "default_true")]
     pub required: bool,
