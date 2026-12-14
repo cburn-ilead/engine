@@ -1,0 +1,38 @@
+[workspace]
+resolver = "2"
+members = [
+    "engine",
+    "abi",
+    "ai",
+    "modules",
+    "samples/starter_viewer",
+    "examples/rust_previewer",
+    "examples/headless_render",
+    "examples/live_updates",
+    "examples/plugin_example",
+    "examples/phase4e_demos",
+    "examples/module_count",
+    "examples/gpu_bench",
+    "examples/phase5_integrated_demo",
+    "examples/phase55_scenarios",
+    "editor",
+]
+
+[workspace.package]
+version = "0.5.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+repository = "https://example.com/everywhen"
+
+[workspace.dependencies]
+glam = "0.29"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+png = "0.17"
+
+[profile.dev]
+opt-level = 1
+debug = 0
+incremental = false
+[profile.release]
+opt-level = 3
