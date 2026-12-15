@@ -1,5 +1,15 @@
 # EVERYWHEN ENGINE
 
+> **Repository status (2026-12-15):** this GitHub tree currently holds the
+> workspace root files, module-system entry points, expansion infrastructure
+> module + tests, and the delivery documents (11 files, byte-exact)
+> — the complete 373-file project (including the 30-module final expansion,
+> all sources, docs and binary artifacts) is delivered in
+> `everywhen-engine-complete.zip` / `everywhen-engine-source.tar.gz`
+> (checksums: `everywhen-engine-SHA256SUMS.txt`) and can be populated into
+> this repository with one command — see **`REPOPULATE.md`**. Exact delivery
+> state and honest limitations: **`EVERYWHEN_FINAL_DELIVERY_REPORT.md`**.
+
 A headless-capable, plugin-extensible, ~280-module 3D engine: external
 developers, studios, technical artists, editors and AI agents integrate it
 as a rendering & scene SERVICE — the core never requires a window or GUI
